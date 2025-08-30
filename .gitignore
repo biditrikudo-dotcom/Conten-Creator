@@ -1,0 +1,11 @@
+# Node (if ever used)
+node_modules/
+dist/
+# OS files
+.DS_Store
+Thumbs.db
+# Editor
+.vscode/
+.idea/
+# Local storage exports or user files
+*.log
